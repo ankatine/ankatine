@@ -22,6 +22,7 @@ Color conversion, 4:2:0 subsampling, 8×8 DCT, quantization, zigzag and Huffman 
 #### Tools I work with
 
 **Hardware:** VHDL · Verilog · Migen/LiteX · Xilinx Vivado · RISC-V (VexRiscv) · Zynq / PYNQ · simulation & timing closure
+---
 **Embedded & software:** C · Python · Java · Linux kernel modules · device tree · Buildroot · RISC-V GCC · Git
 
 #### Contact
