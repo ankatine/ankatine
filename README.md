@@ -26,4 +26,4 @@ Color conversion, 4:2:0 subsampling, 8×8 DCT, quantization, zigzag and Huffman 
 
 #### Contact
 
-kaancetin742@gmail.com 
+kaanetin178@gmail.com 
