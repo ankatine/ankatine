@@ -1,7 +1,6 @@
 I build FPGA-based systems where hardware and software meet: custom RTL, SoC integration, and the Linux drivers and applications that run on top.
 
-Senior double-major student in **Electrical & Electronics Engineering** and **Computer Engineering** at Eskişehir Technical University, Türkiye.
-**Looking for a 2027 internship in Europe** in FPGA, embedded Linux or hardware/software co-design. Happy to relocate.
+Senior double-major student in **Electrical & Electronics Engineering** and **Computer Engineering**.
 
 ---
 
