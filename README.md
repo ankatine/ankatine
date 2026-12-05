@@ -1,6 +1,6 @@
 I build FPGA-based systems where hardware and software meet: custom RTL, SoC integration, and the Linux drivers and applications that run on top.
 
-Senior double-major student in **Electrical & Electronics Engineering** and **Computer Engineering**.
+Double-major student in **Electrical & Electronics Engineering** and **Computer Engineering**.
 
 ---
 
